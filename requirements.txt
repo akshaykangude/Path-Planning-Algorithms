@@ -1,0 +1,8 @@
+# Python 3.10+ required (for list[list[int]] type hints)
+
+# Required for the visualizer
+pygame>=2.5.0
+
+# Optional: for future matplotlib plots
+# matplotlib>=3.7.0
+# numpy>=1.26.0
